@@ -1,25 +1,21 @@
 ---
 # About Me
 
-👋 Hi, I’m Justin Catrell Alcendor, an Full Stack Developer and Business Intelligence enthusiast. I am passionate about creating dynamic and interactive user interfaces while leveraging data-driven insights to make informed decisions.
+👋 Hi, I’m Justin Alcendor, a self-taught Full Stack Developer and Business Intelligence enthusiast. I am passionate about creating dynamic and interactive user interfaces while leveraging data-driven insights to make informed decisions.
 
 ## Skills
 
 ### Frontend Development
-- HTML, CSS, JavaScript
-- React + Redux + React Hooks
+- React + Typescript
 - Responsive Design
 - DOM Manipulation
-- Asynchronous JavaScript
-- Bootstrap, Semantic UI
 - Vite.js
 
 ### Backend Development
-- Java
-- Spring
+- Spring Security
 - Springboot
 - Hibernate
-- Microservices
+- PostgresSQL
 
 ### Business Intelligence
 - Excel, Tableau
@@ -29,8 +25,7 @@
 
 ### Additional Technical Skills
 - Data Structures & Algorithms
-- MongoDB
-- Node.js, Express.js
+- Docker
 - RESTful API Design
 - CI/CD, Agile
 - Git & GitHub
