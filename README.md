@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Justin Alcendor</h1>
 <h3 align="center">A versatile Full-Stack Engineer with a Business Analyst background</h3>
 
-- 🔭 I’m currently working on strengthen my fundamentals, collaborating on open source projects with other engineers to learn more, networking, and building a strong mental foundation from within.
+- 🔭 I’m currently working on **strengthen my fundamentals, collaborating on open source projects with other engineers to learn more, networking, and building a strong mental foundation from within.**
 
 - 🌱 I’m currently learning **Java, Spring Boot 4, Spring Security, TypeScript.**
 
