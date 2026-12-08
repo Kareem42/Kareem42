@@ -9,7 +9,7 @@
 
 - 🤝 I’m looking for help with **strengthening my ability to speak more technically and continuing to build a stronger fundamental foundation.**
 
-- 👨‍💻 All of my latest projects are available at [https://github.io/my-portfolio](https://github.io/my-portfolio)
+- 👨‍💻 All of my latest projects are available at [https://github.io/my-portfolio](https://github.io/my-portfolio).
 
 - 💬 Ask me about **Java, Spring Boot, React, AI, TypeScript, DAX, Tableau, Excel, Power BI.**
 
