@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Justin Alcendor</h1>
 <h3 align="center">A versatile Full-Stack Engineer with a Business Intelligence background</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=kareem42" alt="kareem42" /></a> </p>
-
 - 🔭 I’m currently working on [beefing up my portfolio and networking.](https://github.io/my-portfolio)
 
 - 🌱 I’m currently learning **Java, Spring Boot 4, Spring Security, TypeScript**
