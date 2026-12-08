@@ -3,17 +3,17 @@
 
 - 🔭 I’m currently working on strengthen my fundamentals, collaborating on open source projects with other engineers to learn more, networking, and building a strong mental foundation from within.
 
-- 🌱 I’m currently learning **Java, Spring Boot 4, Spring Security, TypeScript**
+- 🌱 I’m currently learning **Java, Spring Boot 4, Spring Security, TypeScript.**
 
-- 👯 I’m looking to collaborate on **open-source projects or small business projects**
+- 👯 I’m looking to collaborate on **open-source projects or small business projects.**
 
 - 🤝 I’m looking for help with **strengthening my ability to speak more technically and continuing to build a stronger fundamental foundation.**
 
 - 👨‍💻 All of my latest projects are available at [https://github.io/my-portfolio](https://github.io/my-portfolio)
 
-- 💬 Ask me about **Java, Spring Boot, React, AI, TypeScript, DAX, Tableau, Excel, Power BI**
+- 💬 Ask me about **Java, Spring Boot, React, AI, TypeScript, DAX, Tableau, Excel, Power BI.**
 
-- 📫 How to reach me **kareem4209@gmail.com**
+- 📫 You can reach me at **kareem4209@gmail.com.**
 
 - ⚡ Fun fact **I am a nerdy athlete who is actually good at playing sports, loves to learn new technologies, and absorbs knowledge like a sponge.**
 
